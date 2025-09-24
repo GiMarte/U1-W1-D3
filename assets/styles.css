@@ -124,11 +124,14 @@ li{
     text-align: left;
 }
 
-
 .step {
     margin-left: 30px;
 }
 
 main hr, footer hr {
     border-color: rgb(47, 140, 142);
+}
+
+img{
+    cursor: pointer;
 }
