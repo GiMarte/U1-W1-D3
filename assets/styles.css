@@ -4,7 +4,7 @@ body {
 }
 a{
     text-decoration: none;
-    color: rgb(0, 122, 86);
+    color: rgb(0, 12, 122);
 }
 
 p {
@@ -40,9 +40,18 @@ header hr {
 }
 
 #top-title {
-    color: rgb(127, 182, 255);
+    color: rgb(53, 50, 135);
     margin-top: 0;
     padding-top: 0;
+}
+main{
+    padding: 30px;
+}
+
+#title-section {
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
 }
 
 #focaccia{
@@ -73,15 +82,17 @@ header hr {
 }
 
 #featured-in {
-    border-left: 2px solid #ff9f3f;;
+    border-left: 2px solid #ff9f3f;
+    padding-left: 20px;
 }
 
 
 #ingredients{
-    width: 50%;
+    width: 42%;
     margin-left: auto;
     margin-right: auto;
     text-align: left;
+    padding-top: 50px;
 }
 
 #ingredients-title{
@@ -95,7 +106,7 @@ li{
 }
 
 #method{
-    width: 50%;
+    width: 42%;
     margin-left: auto;
     margin-right: auto;
     text-align: left;
@@ -103,4 +114,9 @@ li{
 
 
 .step {
+    margin-left: 30px;
+}
+
+main hr, footer hr {
+    border-color: rgb(47, 140, 142);
 }
