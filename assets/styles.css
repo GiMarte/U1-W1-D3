@@ -1,3 +1,47 @@
-body{
-    text-align: center;
+body {
+  text-align: center;
+  margin: 0;
+}
+
+p {
+  line-height: 150%;
+  text-wrap: balance;
+}
+
+h1 {
+  letter-spacing: -2%;
+  text-wrap: balance;
+}
+
+h2 {
+  line-height: 110%;
+}
+
+h3 {
+  letter-spacing: -1.5%;
+}
+
+header hr {
+    width: 100%;
+    border-bottom: none;
+    border-color: rgba(255, 200, 2, 0.758);
+    background: linear-gradient(to bottom, rgba(244, 213, 102, 0.314), white, rgb(255, 255, 255));
+}
+
+#logo {
+    width: 25vh;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+}
+
+#top-title {
+    color: rgb(127, 182, 255);
+    margin-top: 0;
+    padding-top: 0;
+}
+
+#focaccia{
+    width: 90vh;
+    margin-bottom: 2vh;
+    border-radius: 2vh;
 }
