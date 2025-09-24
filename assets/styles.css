@@ -35,6 +35,12 @@ span{
     font-weight: bold;
 }
 
+#title-section {
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
 header hr {
     width: 100%;
     border-bottom: none;
@@ -58,12 +64,6 @@ header p{
 }
 main{
     padding: 30px;
-}
-
-#title-section {
-    margin-left: auto;
-    margin-right: auto;
-    width: 40%;
 }
 
 #focaccia{
